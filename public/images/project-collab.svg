@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+<defs>
+ <radialGradient id="g" cx="70%" cy="20%" r="85%"><stop offset="0" stop-color="#986d9c" stop-opacity=".75"/><stop offset="1" stop-color="#2c1c31"/></radialGradient>
+ <linearGradient id="line" x1="0" x2="1"><stop stop-color="#986d9c"/><stop offset="1" stop-color="#ffffff" stop-opacity=".08"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<rect width="1200" height="750" fill="url(#g)"/>
+<circle cx="890" cy="290" r="210" fill="#986d9c" opacity=".18" filter="url(#blur)"/>
+<circle cx="890" cy="290" r="155" fill="none" stroke="#986d9c" stroke-width="2" opacity=".65"/>
+<circle cx="890" cy="290" r="112" fill="none" stroke="#fff" stroke-opacity=".22"/>
+<path d="M0 590 Q340 500 650 610 T1200 560" fill="none" stroke="url(#line)" stroke-width="2"/>
+<path d="M0 625 Q340 535 650 645 T1200 595" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<rect x="65" y="62" width="1070" height="626" rx="26" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="100" y="132" fill="#fff" opacity=".65" font-family="Arial,sans-serif" font-size="22" letter-spacing="7">SHAMEER / SELECTED WORK</text>
+<text x="105" y="430" fill="#fff" font-family="Arial,sans-serif" font-size="112" font-weight="700">CC</text>
+<text x="105" y="530" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="2">CREATOR COLLAB</text>
+<text x="108" y="585" fill="#986d9c" font-family="Arial,sans-serif" font-size="24" letter-spacing="6">CONTENT / CAMPAIGN</text>
+<text x="1080" y="650" text-anchor="end" fill="#fff" opacity=".5" font-family="monospace" font-size="18">CONCEPT SHOWCASE · 2026</text>
+</svg>
